@@ -432,7 +432,7 @@ describe('userSettingsAndThemes — Bảng màu giấy mở rộng, Trung tâm C
             lang="vi"
             visionReady={true}
             storageMode="macos-disk"
-            storagePath="/Users/huyhoang/Library/Application Support/KemNotePixel"
+            storagePath="~/Library/Application Support/KemNotePixel"
             userSettings={DEFAULT_USER_SETTINGS}
             penConfig={DEFAULT_PEN_CONFIG}
             activePaperTheme="warm-cream"

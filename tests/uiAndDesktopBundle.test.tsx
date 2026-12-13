@@ -1,5 +1,6 @@
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import React, { act } from 'react';
 import { createRoot, type Root } from 'react-dom/client';
@@ -9,7 +10,7 @@ import { deleteNotebook, listNotebooks } from '../src/services/notebookRepositor
 
 (globalThis as Record<string, unknown>).IS_REACT_ACT_ENVIRONMENT = true;
 
-const DESKTOP_APP_PATH = '/Users/huyhoang/Desktop/KemNote Pixel.app';
+const DESKTOP_APP_PATH = path.join(os.homedir(), 'Desktop', 'KemNote Pixel.app');
 
 async function flushAsyncUi(cycles = 4): Promise<void> {
   for (let i = 0; i < cycles; i++) {
@@ -240,7 +241,7 @@ describe('uiAndDesktopBundle — Giao diện React Studio & Gói ứng dụng ma
   });
 
   describe.skipIf(!fs.existsSync(DESKTOP_APP_PATH))(
-    '3. Kiểm chứng Thực tế Gói Ứng dụng macOS Desktop (/Users/huyhoang/Desktop/KemNote Pixel.app)',
+    '3. Kiểm chứng Thực tế Gói Ứng dụng macOS Desktop (~/Desktop/KemNote Pixel.app)',
     () => {
     it('tồn tại đầy đủ cấu trúc chuẩn Apple Application Bundle ngoài Desktop', () => {
       expect(fs.existsSync(DESKTOP_APP_PATH)).toBe(true);

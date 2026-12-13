@@ -3,7 +3,7 @@ set -euo pipefail
 
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 APP_NAME="KemNote Pixel"
-DESKTOP_APP_PATH="/Users/huyhoang/Desktop/${APP_NAME}.app"
+DESKTOP_APP_PATH="${HOME}/Desktop/${APP_NAME}.app"
 CONTENTS_DIR="${DESKTOP_APP_PATH}/Contents"
 MACOS_DIR="${CONTENTS_DIR}/MacOS"
 RESOURCES_DIR="${CONTENTS_DIR}/Resources"

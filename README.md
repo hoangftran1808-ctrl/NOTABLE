@@ -5,6 +5,7 @@
 
   **Ứng dụng ghi chú học tập, giải bài tập trên Slide & chuyển công thức Toán LaTeX dành cho macOS & Web**
 
+  [![CI](https://github.com/hoangftran1808-ctrl/NOTABLE/actions/workflows/ci.yml/badge.svg)](https://github.com/hoangftran1808-ctrl/NOTABLE/actions/workflows/ci.yml)
   [![Tests](https://img.shields.io/badge/Vitest-212%20Passed-15803D?style=for-the-badge)](./tests)
   [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](./tsconfig.json)
   [![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](./package.json)
@@ -67,8 +68,10 @@
 - Node.js `>= 20` và npm `>= 10`
 - macOS với Command Line Tools (`swiftc`, `sips`, `iconutil`, `codesign`) nếu muốn đóng gói thành ứng dụng `.app` native.
 
-### 1. Cài đặt dependencies
+### 1. Clone mã nguồn & cài đặt dependencies
 ```bash
+git clone https://github.com/hoangftran1808-ctrl/NOTABLE.git
+cd NOTABLE
 npm install
 ```
 
@@ -132,6 +135,7 @@ npm run build:macos
 
 ---
 
-## 📄 Giấy phép (License)
+## 🤝 Đóng góp & Giấy phép (Contributing & License)
 
-Phát hành theo giấy phép **MIT** — xem chi tiết tại [LICENSE](./LICENSE).
+- Mọi đóng góp, báo lỗi hoặc đề xuất tính năng đều được hoan nghênh — xem chi tiết tại [CONTRIBUTING.md](./CONTRIBUTING.md), [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) và [SECURITY.md](./SECURITY.md).
+- Phát hành theo giấy phép **MIT** — xem chi tiết tại [LICENSE](./LICENSE).
